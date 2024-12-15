@@ -19,7 +19,7 @@
 
  * *Solar System Zoom* - in the pages that show a top-down view of the Solar System, the view is automatically zoomed to a reasonable level.  However, if you would like to zoom in for a closer look, or zoom out to see the wider context, you can set the Zoom Level here.
 
-    * **_IMPORTANT!_** - Solar System Zoom applies only to the view you are currently in.  As soon as you move to a different view/screen/mode the Zoom setting resets.  So this is for looking closer at whatever View you are currently looking at.
+    * **_IMPORTANT!_** - Solar System Zoom applies only to the view you are currently in.  As soon as you move to a different view/screen/mode the Zoom setting resets.  So this is for looking closer at whatever View you are currently looking at. But it is not a permanent setting affecting future views.
 
  * *Planet Display Size* - this will make the circles representing the planets larger or smaller. 
 
