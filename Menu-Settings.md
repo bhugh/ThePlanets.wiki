@@ -15,17 +15,32 @@
 
 * *Help - Abbreviations* - you can tab through the entire list of planets. Just press the Select Key repeatedly _OR_ swipe.  See [the same list with more info here](https://github.com/bhugh/ThePlanets/wiki/The-Planets-for-Garmin-%E2%80%90-General-Information).
 
-* *Manual Mode Interval* - the very first screen you see on entering the app is "Manual Mode".  Here  you see the planets, sun, & moon on the ecliptic.  When you press UP or DOWN (or swipe, depending on your watch) you will move backwards or forwards in time.  This setting determines how far each button press or swipe will move you - 30 minutes, 15 minutes, or whatever other interval you like.
-
  * *Solar System Zoom* - in the pages that show a top-down view of the Solar System, the view is automatically zoomed to a reasonable level.  However, if you would like to zoom in for a closer look, or zoom out to see the wider context, you can set the Zoom Level here.
+
+    * **_IMPORTANT!_** - Solar System Zoom applies only to the view you are currently in.  As soon as you move to a different view/screen/mode the Zoom setting resets.  So this is for looking closer at whatever View you are currently looking at.
 
  * *Planet Display Size* - this will make the circles representing the planets larger or smaller. 
 
    * Note that each planet has a small symbol or diagram inside it to help identify it.  These are more easily visible at larger planet sizes - and you may be able to dispense with Planet Labels once you have learned to identify the symbols.
 
+* "Objects to Display" - Note that this affects the top-down Solar System views only.  The Ecliptic Views (first three modes/pages) always show the visible planets plus Sun & Moon.  For Objects to Display, you have three choices:
+
+   * _All objects:_ Sun, traditional planets, Earth's moon, a selection of the largest dwarf planets & the dwarf planet/asteroid Ceres.
+
+   * _Traditional planets only:_ Sun, Mercury, Venus, Earth, Moon, Mars, Jupiter, Saturn, Neptune, Uranus, Pluto.
+
+   * Dwarf Planets/Asteroids only: Ceres, Pluto, Chiron, Eris, Gonggon, Quaoar, Makemake, Haumea, plus Earth and Moon.
+
+      * Note that narrowing down the display to fewer objects results in less clutter, and also much faster animation speeds.
+
+      * If you are wondering "Where are all the planets?" when you start the app - check this setting.  Perhaps you are looking at Dwarf Planets only, or Traditional Planets only.
+
+ * *Manual Mode Interval* - the very first screen you see on entering the app is "Manual Mode".  Here  you see the planets, sun, & moon on the ecliptic.  When you press UP or DOWN (or swipe, depending on your watch) you will move backwards or forwards in time.  This setting determines how far each button press or swipe will move you - 30 minutes, 15 minutes, or whatever other interval you like.
+
+
  * *Ecliptic Circle Size* - this controls the large circle you see in the first 3 pages/modes of the app.  You can make it smaller or larger.  If you choose a larger planet size (above), you may need to adjust this size so that the planets are not squeezed off the screen.
 
-   *_Ecliptic explanation:_ In the first three modes/pages of the app, the large circle shown represents the ecliptic.  The [ecliptic](https://en.wikipedia.org/wiki/Ecliptic) is the path of the Sun through the earth's sky. The sun, the moon, and all the planets orbit on or very near the ecliptic.  From the earth, the ecliptic looks like a big circle - placed at a slight angle to the big circle of the equator. By placing the sun, moon, and planets on the circle representing the ecliptic, the app is able to show at a glance the location of all the planets, the sun, and the  moon.
+   * _Ecliptic explanation:_ In the first three modes/pages of the app, the large circle shown represents the ecliptic.  The [ecliptic](https://en.wikipedia.org/wiki/Ecliptic) is the path of the Sun through the earth's sky. The sun, the moon, and all the planets orbit on or very near the ecliptic.  From the earth, the ecliptic looks like a big circle - placed at a slight angle to the big circle of the equator. By placing the sun, moon, and planets on the circle representing the ecliptic, the app is able to show at a glance the location of all the planets, the sun, and the  moon.
 
  * *Show Orbit Dots* - in the Solar System top-down views, the planets leave a trail of dots showing their past orbit.  If you'd like to turn this feature off, use this option.
 
@@ -40,19 +55,6 @@
    ** Many devices will not be able to achieve faster frame rates.  There is no harm in trying - but for these slower devices, setting a slower refresh rate might result in a smoother experience.
 
    ** Faster refresh rates will, of course, use more battery.
-
-* "Objects to Display" - Note that this affects the top-down Solar System views only.  The Ecliptic Views (first three modes/pages) always show the visible planets plus Sun & Moon.  For Objects to Display, you have three choices:
-
-   * _All objects:_ Sun, traditional planets, Earth's moon, a selection of the largest dwarf planets & the dwarf planet/asteroid Ceres.
-
-   * _Traditional planets only:_ Sun, Mercury, Venus, Earth, Moon, Mars, Jupiter, Saturn, Neptune, Uranus, Pluto.
-
-   * Dwarf Planets/Asteroids only: Ceres, Pluto, Chiron, Eris, Gonggon, Quaoar, Makemake, Haumea, plus Earth and Moon.
-
-    * Note that narrowing down the display to fewer objects results in less clutter, and also much faster animation speeds.
-
-    * If you are wondering "Where are all the planets?" when you start the app - check this setting.  Perhaps you are looking at Dwarf Planets only, or Traditional Planets only.
-
 
 
 
