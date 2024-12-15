@@ -21,7 +21,7 @@
 
  * *Planet Display Size* - this will make the circles representing the planets larger or smaller. 
 
- - Note that each planet has a small symbol or diagram inside it to help identify it.  These are more easily visible at larger planet sizes - and you may be able to dispense with Planet Labels once you have learned to identify the symbols.
+> * Note that each planet has a small symbol or diagram inside it to help identify it.  These are more easily visible at larger planet sizes - and you may be able to dispense with Planet Labels once you have learned to identify the symbols.
 
  * *Ecliptic Circle Size* - this controls the large circle you see in the first 3 pages/modes of the app.  You can make it smaller or larger.  If you choose a larger planet size (above), you may need to adjust this size so that the planets are not squeezed off the screen.
 
