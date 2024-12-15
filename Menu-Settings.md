@@ -1,4 +1,4 @@
->>>> _Note: A few older watches cannot access the menu.  For them, pressing "MENU" simply exits the app (and is the quickest way to exit the app).  Examples: FR 735, Approach 20, D2 Bravo._
+\>\>\>\> _Note: A few older watches cannot access the menu.  For them, pressing "MENU" simply exits the app (and is the quickest way to exit the app).  Examples: FR 735, Approach 20, D2 Bravo._
 
 * Access the menu the same way you generally access your watch menus (long press of MENU button or similar, for most devices).
 
