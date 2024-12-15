@@ -1,5 +1,5 @@
 Welcome to the ThePlanets wiki!
 
- * General info
+ * [General info]
 
- * Menu settings
+ * [Menu settings]
