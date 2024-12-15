@@ -1,5 +1,7 @@
 \>\>\>\> _Note: A few older watches cannot access the menu.  For them, pressing "MENU" simply exits the app (and is the quickest way to exit the app).  Examples: FR 735, Approach 20, D2 Bravo._
 
+## HOW TO ACCESS & USE THE MENU OPTIONS FOR THE APP
+
 * Access the menu the same way you generally access your watch menus (long press of MENU button or similar, for most devices).
 
 * Once you see a menu option, press SELECT or SWIPE to move through the list of options.  Once you have the option you want, use the button or swipe to go BACK to the app, or move on to the next Menu option.
