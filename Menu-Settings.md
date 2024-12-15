@@ -46,11 +46,11 @@
 
  * *Show Orbit Dots* - in the Solar System top-down views, the planets leave a trail of dots showing their past orbit.  If you'd like to turn this feature off, use this option.
 
- * *Show Orbit Dots* - in the Solar System top-down views, the planets leave a trail of dots showing their past orbit.  If you'd like to turn this feature off, use this option.
-
  * *Reset Orbit Dots When Speed Changed* - when you use UP/DOWN or swipe to change the time interval in Solar System View, you can either leave the previously drawn Orbit Dots, or erase them. Different time intervals will often make different patterns of dots - for example, the earth makes a very different pattern if the time interval is 1 month vs 4 months vs 6 months vs 1 year.  Depending on what you are looking for, you might want to preserve OR change the dots when you change this time interval.
 
     * TIP: Watching the orbits & dots at different time intervals can give you a clue about orbital resonances.  If you watch the Inner Solar System at a 365.25 day interval, it is clear why the earth shows a certain pattern in its orbit.  But why do Venus and Mars also show noticeable patterns?
+
+    * If "Reset Orbit Dots When Speed Changed" is OFF, you will miss this type of subtle pattern - that's why it's on by default.  But of course, you can turn it off.
 
  * *Display Planet Labels* - Each planet is labeled with a two-letter abbreviation - Ea for earth, Me for Mercury, Mo for Moon, etc.  You can choose to show these labels always, never, flashing frequently, flashing infrequently, or flashing "randomly".  Flashing randomly will show just one label at a time, jumping randomly from one planet to the next.
 
