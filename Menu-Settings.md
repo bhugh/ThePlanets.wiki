@@ -11,13 +11,14 @@
 * _BEWARE this can cause unexpected behavior!_ For example, if you set the view to "Dwarf Planets & Asteroids ONLY", then next time you enter the app you may wonder what happened to Venus, Jupiter, Saturn, etc. . . .
 
 ## MENU SETTINGS
-* *Exit App* - this is the quickest way to exit the app. Exiting via the back key can take several keypresses.
+* **Exit App** - this is the quickest way to exit the app. Exiting via the back key can take several keypresses.
 
-* *Reset Date (to now)*
+* **Reset Date (to now)** - When viewing the Outer Solar System and such, you can easily move the date forward or backwards by hundreds or thousands of years.  If you want to reset everything back to the present, just select this option.  
+    * TIP: Moving between modes usually resets to today's date as well.
 
-* *Help - Abbreviations* - you can tab through the entire list of planets. Just press the Select Key repeatedly _OR_ swipe.  See [the same list with more info here](https://github.com/bhugh/ThePlanets/wiki/The-Planets-for-Garmin-%E2%80%90-General-Information).
+* **Help - Abbreviations** - you can tab through the entire list of planets. Just press the Select Key repeatedly _OR_ swipe.  See [the same list with more info here](https://github.com/bhugh/ThePlanets/wiki/The-Planets-for-Garmin-%E2%80%90-General-Information).
 
- * *Solar System Zoom* - in the pages that show a top-down view of the Solar System, the view is automatically zoomed to a reasonable level.  However, if you would like to zoom in for a closer look, or zoom out to see the wider context, you can set the Zoom Level here.
+ * **Solar System Zoom** - in the pages that show a top-down view of the Solar System, the view is automatically zoomed to a reasonable level.  However, if you would like to zoom in for a closer look, or zoom out to see the wider context, you can set the Zoom Level here.
 
     * **_IMPORTANT!_** - Solar System Zoom applies only to the view you are currently in.  As soon as you move to a different view/screen/mode the Zoom setting resets.  So this is for looking closer at whatever View you are currently looking at. But it is not a permanent setting affecting future views.
 
