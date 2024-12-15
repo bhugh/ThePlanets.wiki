@@ -1,6 +1,6 @@
-_Note: A few older watches cannot access the menu.  For them, pressing "MENU" simply exits the app (and is the quickest way to exit the app).  Examples: FR 735, Approach 20, D2 Bravo._
+>>>> _Note: A few older watches cannot access the menu.  For them, pressing "MENU" simply exits the app (and is the quickest way to exit the app).  Examples: FR 735, Approach 20, D2 Bravo._
 
-* Access the menu the same way you generally access your watch menus (long press of MENU button or similar, usually).
+* Access the menu the same way you generally access your watch menus (long press of MENU button or similar, for most devices).
 
 * Once you see a menu option, press SELECT or SWIPE to move through the list of options.  Once you have the option you want, use the button or swipe to go BACK to the app, or move on to the next Menu option.
 
@@ -21,11 +21,11 @@ _Note: A few older watches cannot access the menu.  For them, pressing "MENU" si
 
  * *Planet Display Size* - this will make the circles representing the planets larger or smaller. 
 
-** Note that each planet has a small symbol or diagram inside it to help identify it.  These are more easily visible at larger planet sizes - and you may be able to dispense with Planet Labels once you have learned to identify the symbols.
+ * * Note that each planet has a small symbol or diagram inside it to help identify it.  These are more easily visible at larger planet sizes - and you may be able to dispense with Planet Labels once you have learned to identify the symbols.
 
  * *Ecliptic Circle Size* - this controls the large circle you see in the first 3 pages/modes of the app.  You can make it smaller or larger.  If you choose a larger planet size (above), you may need to adjust this size so that the planets are not squeezed off the screen.
 
-** _Ecliptic explanation:_ In the first three modes/pages of the app, the large circle shown represents the ecliptic.  The [ecliptic](https://en.wikipedia.org/wiki/Ecliptic) is the path of the Sun through the earth's sky. The sun, the moon, and all the planets orbit on or very near the ecliptic.  From the earth, the ecliptic looks like a big circle - placed at a slight angle to the big circle of the equator. By placing the sun, moon, and planets on the circle representing the ecliptic, the app is able to show at a glance the location of all the planets, the sun, and the  moon.
+ ** _Ecliptic explanation:_ In the first three modes/pages of the app, the large circle shown represents the ecliptic.  The [ecliptic](https://en.wikipedia.org/wiki/Ecliptic) is the path of the Sun through the earth's sky. The sun, the moon, and all the planets orbit on or very near the ecliptic.  From the earth, the ecliptic looks like a big circle - placed at a slight angle to the big circle of the equator. By placing the sun, moon, and planets on the circle representing the ecliptic, the app is able to show at a glance the location of all the planets, the sun, and the  moon.
 
  * *Show Orbit Dots* - in the Solar System top-down views, the planets leave a trail of dots showing their past orbit.  If you'd like to turn this feature off, use this option.
 
