@@ -25,7 +25,7 @@
 
  * *Ecliptic Circle Size* - this controls the large circle you see in the first 3 pages/modes of the app.  You can make it smaller or larger.  If you choose a larger planet size (above), you may need to adjust this size so that the planets are not squeezed off the screen.
 
-   * - _Ecliptic explanation:_ In the first three modes/pages of the app, the large circle shown represents the ecliptic.  The [ecliptic](https://en.wikipedia.org/wiki/Ecliptic) is the path of the Sun through the earth's sky. The sun, the moon, and all the planets orbit on or very near the ecliptic.  From the earth, the ecliptic looks like a big circle - placed at a slight angle to the big circle of the equator. By placing the sun, moon, and planets on the circle representing the ecliptic, the app is able to show at a glance the location of all the planets, the sun, and the  moon.
+   *_Ecliptic explanation:_ In the first three modes/pages of the app, the large circle shown represents the ecliptic.  The [ecliptic](https://en.wikipedia.org/wiki/Ecliptic) is the path of the Sun through the earth's sky. The sun, the moon, and all the planets orbit on or very near the ecliptic.  From the earth, the ecliptic looks like a big circle - placed at a slight angle to the big circle of the equator. By placing the sun, moon, and planets on the circle representing the ecliptic, the app is able to show at a glance the location of all the planets, the sun, and the  moon.
 
  * *Show Orbit Dots* - in the Solar System top-down views, the planets leave a trail of dots showing their past orbit.  If you'd like to turn this feature off, use this option.
 
@@ -33,11 +33,26 @@
 
  * *Screen Refresh Rate* - This controls the speed with which the screen animations refresh.  If you have a high-powered watch you may be able to achieve smoother animations by choosing a faster refresh level.  With a slower watch, you may achieve smoother animations by choosing a slower refresh.  Slower refreshes will use less battery, of course.
 
- ** If the action on the screen is moving along too fast for you to see, you can slow the refresh rate to slow it down.  Usually you can slow down the speed by using the UP/DOWN keys (or swiping) to change the time interval. But, for example, in "Auto Mode (fast)", time moves forward by a minimum of one day. At 10 frames per minute, a month will zip by in a flash.  So you can set the refresh rate to, say, 2 per second, which will slow the action down.
+   * If the action on the screen is moving along too fast for you to see, you can slow the refresh rate to slow it down.  Usually you can slow down the speed by using the UP/DOWN keys (or swiping) to change the time interval. But, for example, in "Auto Mode (fast)", time moves forward by a minimum of one day. At 10 frames per minute, a month will zip by in a flash.  So you can set the refresh rate to, say, 2 per second, which will slow the action down.
 
- ** You can also pause & resume movement by using the BACK and then SELECT keys.
+   ** You can also pause & resume movement by using the BACK and then SELECT keys.
 
- ** Many devices will not be able to achieve faster frame rates.  There is no harm in trying - but in this case setting a slower refresh rate might result in a smoother experience.
+   ** Many devices will not be able to achieve faster frame rates.  There is no harm in trying - but for these slower devices, setting a slower refresh rate might result in a smoother experience.
 
-* 
+   ** Faster refresh rates will, of course, use more battery.
+
+* "Objects to Display" - Note that this affects the top-down Solar System views only.  The Ecliptic Views (first three modes/pages) always show the visible planets plus Sun & Moon.  For Objects to Display, you have three choices:
+
+   * _All objects:_ Sun, traditional planets, Earth's moon, a selection of the largest dwarf planets & the dwarf planet/asteroid Ceres.
+
+   * _Traditional planets only:_ Sun, Mercury, Venus, Earth, Moon, Mars, Jupiter, Saturn, Neptune, Uranus, Pluto.
+
+   * Dwarf Planets/Asteroids only: Ceres, Pluto, Chiron, Eris, Gonggon, Quaoar, Makemake, Haumea, plus Earth and Moon.
+
+    * Note that narrowing down the display to fewer objects results in less clutter, and also much faster animation speeds.
+
+    * If you are wondering "Where are all the planets?" when you start the app - check this setting.  Perhaps you are looking at Dwarf Planets only, or Traditional Planets only.
+
+
+
 
